@@ -1,0 +1,11 @@
+Create a Django project with one application, the application should have three views (or pages) as follows:
+
+Default path: it should show a simple HTML page with text that says this is a site to calculate tax.
+
+(anyNumber): it should take the number and calculate the total price after 15% tax (tax_rate should be stored in a variable inside views.py).
+
+taxrate”: it should display a simple HTML page that shows the tax rate in a header element.
+
+Note that you should use the variable tax_rate to get the value and not hard code it (do not return a <h1> 15% </h1> as a response).
+
+Note that your answer for this lab is a link to a GitHub Repository that has the solution files.
